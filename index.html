@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pathology Exam Prep</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            app: {
+              bg: 'var(--bg-main)',
+              'bg-sec': 'var(--bg-secondary)',
+              card: 'var(--bg-card)',
+              primary: 'var(--color-primary)',
+              'primary-hover': 'var(--color-primary-hover)',
+              secondary: 'var(--color-secondary)',
+              'secondary-hover': 'var(--color-secondary-hover)',
+              text: 'var(--text-main)',
+              'text-sec': 'var(--text-secondary)',
+              muted: 'var(--text-muted)',
+              border: 'var(--color-border)',
+              divider: 'var(--color-divider)',
+              hover: 'var(--bg-hover)',
+              progress: 'var(--color-progress)',
+              'selected-bg': 'var(--bg-selected)',
+              'selected-border': 'var(--border-selected)',
+              'correct-bg': 'var(--bg-correct)',
+              'correct-border': 'var(--border-correct)',
+              'wrong-bg': 'var(--bg-wrong)',
+              'wrong-border': 'var(--border-wrong)',
+              warning: 'var(--color-warning)',
+              success: 'var(--color-success)',
+              error: 'var(--color-error)'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-app-bg text-app-text transition-colors duration-300">
+  <div id="app"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
